@@ -1,0 +1,6 @@
+{
+  "name": "ZenTracker",
+  "description": "A clean, local-first Kanban issue tracker for focused task management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
